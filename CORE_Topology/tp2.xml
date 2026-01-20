@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<scenario>
+  <networks/>
+  <devices>
+    <device id="1" name="GroundControl" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="728.8899536132812" y="46.93248748779297" lat="47.5787398102775" lon="-122.12250262396341" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="2" name="MotherShip" icon="" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="731.855224609375" y="412.69110107421875" lat="47.575415056318114" lon="-122.12246266773954" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="3" name="Rover3" icon="/volume/imagens/rover1.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="201.07664489746094" y="1389.3751220703125" lat="47.566535942220185" lon="-122.12961476539913" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="4" name="Rover2" icon="/volume/imagens/rover1.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="731.2223510742188" y="1366.360595703125" lat="47.56674518647498" lon="-122.12247119553909" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="5" name="Rover1" icon="/volume/imagens/rover1.png" canvas="1" type="PC" class="" image="" compose="" compose_name="">
+      <position x="1332.5596923828125" y="1393.803955078125" lat="47.56649567590947" lon="-122.11436833766996" alt="2.0"/>
+      <services>
+        <service name="DefaultRoute"/>
+      </services>
+    </device>
+    <device id="8" name="Satellite10" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="243.05288696289062" y="1076.6949462890625" lat="47.569378707026054" lon="-122.12904914690185" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="9" name="Satellite1" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="327.9477233886719" y="814.1064453125" lat="47.57176593889158" lon="-122.12790521196528" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="10" name="Satellite2" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="507.4477844238281" y="632.5845947265625" lat="47.57341611794035" lon="-122.12548649724036" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="11" name="Satellite9" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="527.2701416015625" y="1048.4891357421875" lat="47.56963513554157" lon="-122.12521939634406" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="12" name="Satellite8" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="803.9850463867188" y="1058.6871337890625" lat="47.5695424222544" lon="-122.1214907379194" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="13" name="Satellite3" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="778.135986328125" y="760.7943115234375" lat="47.572250594292214" lon="-122.12183904700535" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="14" name="Satellite4" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="1036.1109619140625" y="596.923583984375" lat="47.573740298986806" lon="-122.11836290405303" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="15" name="Satellite7" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="1104.1307373046875" y="1085.8623046875" lat="47.5692953632155" lon="-122.11744635599517" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="16" name="Satellite6" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="1323.92138671875" y="1009.90478515625" lat="47.56998591682375" lon="-122.11448473650003" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="17" name="Satellite5" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="1292.4605712890625" y="757.8043823242188" lat="47.57227777531367" lon="-122.11490866247031" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+    <device id="6" name="SatelliteGC" icon="/volume/imagens/satelite.png" canvas="1" type="router" class="" image="" compose="" compose_name="">
+      <position x="727.7571411132812" y="231.91122436523438" lat="47.57705837581726" lon="-122.12251788830515" alt="2.0"/>
+      <services>
+        <service name="IPForward"/>
+        <service name="OSPFv2"/>
+        <service name="OSPFv3"/>
+        <service name="zebra"/>
+      </services>
+    </device>
+  </devices>
+  <links>
+    <link node1="8" node2="3">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:02" ip4="10.0.1.1" ip4_mask="24" ip6="2001:0:0:1::1" ip6_mask="64"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:03" ip4="10.0.1.20" ip4_mask="24" ip6="2001:0:0:1::14" ip6_mask="64"/>
+      <options delay="20000" bandwidth="0" loss="2.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="8" node2="9">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:04" ip4="10.0.2.1" ip4_mask="24" ip6="2001:0:0:2::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:05" ip4="10.0.2.2" ip4_mask="24" ip6="2001:0:0:2::2" ip6_mask="64"/>
+      <options delay="100000" bandwidth="0" loss="5.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="9" node2="10">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:08" ip4="10.0.4.1" ip4_mask="24" ip6="2001:0:0:4::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:09" ip4="10.0.4.2" ip4_mask="24" ip6="2001:0:0:4::2" ip6_mask="64"/>
+      <options delay="90000" bandwidth="0" loss="3.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="10" node2="2">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:0a" ip4="10.0.5.1" ip4_mask="24" ip6="2001:0:0:5::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:0b" ip4="10.0.5.20" ip4_mask="24" ip6="2001:0:0:5::14" ip6_mask="64"/>
+      <options delay="80000" bandwidth="0" loss="7.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="13">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:0c" ip4="10.0.6.20" ip4_mask="24" ip6="2001:0:0:6::14" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:0d" ip4="10.0.6.1" ip4_mask="24" ip6="2001:0:0:6::1" ip6_mask="64"/>
+      <options delay="10000" bandwidth="0" loss="10.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="14">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:0e" ip4="10.0.7.20" ip4_mask="24" ip6="2001:0:0:7::14" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:0f" ip4="10.0.7.1" ip4_mask="24" ip6="2001:0:0:7::1" ip6_mask="64"/>
+      <options delay="10000" bandwidth="0" loss="5.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="11" node2="4">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:10" ip4="10.0.8.1" ip4_mask="24" ip6="2001:0:0:8::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:11" ip4="10.0.8.20" ip4_mask="24" ip6="2001:0:0:8::14" ip6_mask="64"/>
+      <options delay="100000" bandwidth="0" loss="10.0" dup="0" jitter="25000" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="12" node2="4">
+      <iface1 id="0" name="eth0" mac="00:00:00:aa:00:12" ip4="10.0.9.1" ip4_mask="24" ip6="2001:0:0:9::1" ip6_mask="64"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:13" ip4="10.0.9.20" ip4_mask="24" ip6="2001:0:0:9::14" ip6_mask="64"/>
+      <options delay="40000" bandwidth="0" loss="5.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="8" node2="4">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:14" ip4="10.0.10.1" ip4_mask="24" ip6="2001:0:0:a::1" ip6_mask="64"/>
+      <iface2 id="2" name="eth2" mac="00:00:00:aa:00:15" ip4="10.0.10.20" ip4_mask="24" ip6="2001:0:0:a::14" ip6_mask="64"/>
+      <options delay="60000" bandwidth="0" loss="7.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="11" node2="8">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:16" ip4="10.0.11.1" ip4_mask="24" ip6="2001:0:0:b::1" ip6_mask="64"/>
+      <iface2 id="3" name="eth3" mac="00:00:00:aa:00:17" ip4="10.0.11.2" ip4_mask="24" ip6="2001:0:0:b::2" ip6_mask="64"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="11" node2="10">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:18" ip4="10.0.12.1" ip4_mask="24" ip6="2001:0:0:c::1" ip6_mask="64"/>
+      <iface2 id="2" name="eth2" mac="00:00:00:aa:00:19" ip4="10.0.12.2" ip4_mask="24" ip6="2001:0:0:c::2" ip6_mask="64"/>
+      <options delay="80000" bandwidth="0" loss="15.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="12">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:1a" ip4="10.0.13.1" ip4_mask="24" ip6="2001:0:0:d::1" ip6_mask="64"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:1b" ip4="10.0.13.2" ip4_mask="24" ip6="2001:0:0:d::2" ip6_mask="64"/>
+      <options delay="150000" bandwidth="0" loss="20.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="10" node2="13">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:1c" ip4="10.0.14.1" ip4_mask="24" ip6="2001:0:0:e::1" ip6_mask="64"/>
+      <iface2 id="2" name="eth2" mac="00:00:00:aa:00:1d" ip4="10.0.14.2" ip4_mask="24" ip6="2001:0:0:e::2" ip6_mask="64"/>
+      <options delay="20000" bandwidth="0" loss="2.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="13" node2="14">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:1e" ip4="10.0.15.1" ip4_mask="24" ip6="2001:0:0:f::1" ip6_mask="64"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:1f" ip4="10.0.15.2" ip4_mask="24" ip6="2001:0:0:f::2" ip6_mask="64"/>
+      <options delay="0" bandwidth="0" loss="11.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="14" node2="15">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:20" ip4="10.0.16.1" ip4_mask="24" ip6="2001:0:0:10::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:21" ip4="10.0.16.2" ip4_mask="24" ip6="2001:0:0:10::2" ip6_mask="64"/>
+      <options delay="300000" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="14" node2="17">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:22" ip4="10.0.17.1" ip4_mask="24" ip6="2001:0:0:11::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:23" ip4="10.0.17.2" ip4_mask="24" ip6="2001:0:0:11::2" ip6_mask="64"/>
+      <options delay="70000" bandwidth="0" loss="15.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="17" node2="16">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:24" ip4="10.0.18.1" ip4_mask="24" ip6="2001:0:0:12::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:25" ip4="10.0.18.2" ip4_mask="24" ip6="2001:0:0:12::2" ip6_mask="64"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="16" node2="15">
+      <iface1 id="1" name="eth1" mac="00:00:00:aa:00:26" ip4="10.0.19.1" ip4_mask="24" ip6="2001:0:0:13::1" ip6_mask="64"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:27" ip4="10.0.19.2" ip4_mask="24" ip6="2001:0:0:13::2" ip6_mask="64"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="15" node2="5">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:28" ip4="10.0.20.1" ip4_mask="24" ip6="2001:0:0:14::1" ip6_mask="64"/>
+      <iface2 id="0" name="eth0" mac="00:00:00:aa:00:29" ip4="10.0.20.20" ip4_mask="24" ip6="2001:0:0:14::14" ip6_mask="64"/>
+      <options delay="100000" bandwidth="0" loss="5.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="16" node2="5">
+      <iface1 id="2" name="eth2" mac="00:00:00:aa:00:2a" ip4="10.0.21.1" ip4_mask="24" ip6="2001:0:0:15::1" ip6_mask="64"/>
+      <iface2 id="1" name="eth1" mac="00:00:00:aa:00:2b" ip4="10.0.21.20" ip4_mask="24" ip6="2001:0:0:15::14" ip6_mask="64"/>
+      <options delay="200000" bandwidth="0" loss="4.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="15" node2="12">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:2c" ip4="10.0.22.1" ip4_mask="24" ip6="2001:0:0:16::1" ip6_mask="64"/>
+      <iface2 id="2" name="eth2" mac="00:00:00:aa:00:2d" ip4="10.0.22.2" ip4_mask="24" ip6="2001:0:0:16::2" ip6_mask="64"/>
+      <options delay="70000" bandwidth="0" loss="5.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="12" node2="11">
+      <iface1 id="3" name="eth3" mac="00:00:00:aa:00:2e" ip4="10.0.23.1" ip4_mask="24" ip6="2001:0:0:17::1" ip6_mask="64"/>
+      <iface2 id="3" name="eth3" mac="00:00:00:aa:00:2f" ip4="10.0.23.2" ip4_mask="24" ip6="2001:0:0:17::2" ip6_mask="64"/>
+      <options delay="20000" bandwidth="0" loss="4.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="2" node2="6">
+      <iface1 id="3" name="GC" mac="00:00:00:aa:00:30" ip4="172.16.1.1" ip4_mask="24" ip6="2001:0:0:1a::14" ip6_mask="64"/>
+      <iface2 id="0" name="MotherShip" mac="00:00:00:aa:00:31" ip4="172.16.1.2" ip4_mask="24" ip6="2001:0:0:1a::1" ip6_mask="64"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+    <link node1="6" node2="1">
+      <iface1 id="1" name="GC" mac="00:00:00:aa:00:32" ip4="172.16.2.1" ip4_mask="24" ip6="2001:0:0:1b::1" ip6_mask="64"/>
+      <iface2 id="0" name="Satellite" mac="00:00:00:aa:00:33" ip4="172.16.2.2" ip4_mask="24" ip6="2001:0:0:1b::14" ip6_mask="64"/>
+      <options delay="0" bandwidth="0" loss="0.0" dup="0" jitter="0" unidirectional="0" buffer="0"/>
+    </link>
+  </links>
+  <service_configurations>
+    <service name="DefaultRoute" node="2">
+      <templates>
+        <template name="defaultroute.sh"><![CDATA[#!/bin/sh
+# auto-generated by DefaultRoute service
+ip route add default via 10.0.5.1
+ip route add default via 2001:0:0:5::1
+ip route add 172.16.2.0/24 via 172.16.1.2]]></template>
+      </templates>
+    </service>
+  </service_configurations>
+  <session_origin lat="47.579166412353516" lon="-122.13232421875" alt="2.0" scale="150.0"/>
+  <session_options>
+    <configuration name="controlnet" value=""/>
+    <configuration name="controlnet0" value=""/>
+    <configuration name="controlnet1" value=""/>
+    <configuration name="controlnet2" value=""/>
+    <configuration name="controlnet3" value=""/>
+    <configuration name="controlnet_updown_script" value=""/>
+    <configuration name="enablerj45" value="1"/>
+    <configuration name="preservedir" value="0"/>
+    <configuration name="enablesdt" value="0"/>
+    <configuration name="sdturl" value="tcp://127.0.0.1:50000/"/>
+    <configuration name="ovs" value="0"/>
+    <configuration name="platform_id_start" value="1"/>
+    <configuration name="nem_id_start" value="1"/>
+    <configuration name="link_enabled" value="1"/>
+    <configuration name="loss_threshold" value="30"/>
+    <configuration name="link_interval" value="1"/>
+    <configuration name="link_timeout" value="4"/>
+    <configuration name="mtu" value="0"/>
+    <configuration name="checksums" value="0"/>
+  </session_options>
+  <session_metadata>
+    <configuration name="shapes" value="[{&quot;canvas&quot;: 1, &quot;type&quot;: &quot;oval&quot;, &quot;iconcoords&quot;: [914.2351919536205, 245.71653083273495, 914.2351919536205, 245.71653083273495], &quot;label&quot;: &quot;&quot;, &quot;fontfamily&quot;: &quot;Arial&quot;, &quot;fontsize&quot;: 12, &quot;labelcolor&quot;: &quot;#000000&quot;, &quot;color&quot;: &quot;&quot;, &quot;border&quot;: &quot;#000000&quot;, &quot;width&quot;: 1, &quot;bold&quot;: false, &quot;italic&quot;: false, &quot;underline&quot;: false}]"/>
+    <configuration name="edges" value="[]"/>
+    <configuration name="hidden" value="[]"/>
+    <configuration name="canvas" value="{&quot;gridlines&quot;: true, &quot;canvases&quot;: [{&quot;id&quot;: 1, &quot;wallpaper&quot;: null, &quot;wallpaper_style&quot;: 1, &quot;fit_image&quot;: false, &quot;dimensions&quot;: [1500, 1500]}]}"/>
+  </session_metadata>
+</scenario>
