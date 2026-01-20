@@ -26,3 +26,8 @@ O projeto está dividido em quatro componentes principais:
 1. Instalar dependências:
    ```bash
    pip install -r requirements.txt
+2. Inicializar o core-gui no docker ou em uma máquina virtual
+  ```
+     ./core-gui
+
+3. ere
