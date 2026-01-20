@@ -25,9 +25,14 @@ O projeto está dividido em quatro componentes principais:
 ## ⚙️ Setup Inicial
 1. Instalar dependências:
    ```bash
-   pip install -r requirements.txt
+      pip install -r requirements.txt
 2. Inicializar o core-gui no docker ou em uma máquina virtual
-  ```
+   ```bash
      ./core-gui
-
-3. ere
+3. Criar o chmod para o run_stack e para o stop_stack
+   ```bash
+      chmod +x run_stack.sh && chmod +x stop_stack.sh
+4. Inicializar o terminal
+   ```bash
+      ./run_stack.sh
+  
